@@ -1,4 +1,4 @@
-# 🎓 Education Cost Calculator
+# Education Cost Calculator
 
 A simple web app that shows students and parents what a degree will **really** cost once education-loan interest is included, not just the fees.
 
